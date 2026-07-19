@@ -1,0 +1,5 @@
+初始化: 批量 Word/PDF 互转桌面应用
+
+基于 PyQt6 的桌面工具，支持 Word↔PDF 互转：
+- Word → PDF: 兼容 Microsoft Word / WPS Office / LibreOffice
+- PDF → Word: 基于 pdf2docx
